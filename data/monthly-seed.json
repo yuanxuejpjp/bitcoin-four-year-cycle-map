@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "UTC",
   "symbol": "BTCUSDT",
-  "updatedAt": "2026-09-01T05:00:57.957Z",
+  "updatedAt": "2026-10-01T05:44:48.973Z",
   "rows": [
     {
       "monthKey": "2010-08",
@@ -1362,6 +1362,13 @@
       "monthKey": "2026-08",
       "open": 62760.11,
       "close": 78232,
+      "source": "blockchain-info",
+      "isClosed": true
+    },
+    {
+      "monthKey": "2026-09",
+      "open": 77304.32,
+      "close": 84423.31,
       "source": "blockchain-info",
       "isClosed": true
     }
